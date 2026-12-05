@@ -55,9 +55,10 @@ class Session:
 
     def attendance_count(self):
         result = {}
+        dic = self.clean()
         allstudents = self.all_students()
         for student in allstudents:
-            for key, value in self.dic.items():
+            for key, value in dic.items():
                 if student in value:
                     result.setdefault(student, []).append(key)
         return result
