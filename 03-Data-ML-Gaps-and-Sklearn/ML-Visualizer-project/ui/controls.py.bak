@@ -1,0 +1,39 @@
+import tkinter as tk
+from tkinter import ttk
+from data.datasets import NAMES as DATASETS
+from models import MODELS
+from preprocessing.transforms import SCALERS
+from training.optimizers import NAMES as OPTIMIZERS
+
+FIELDS = [
+    ("dataset", "Dataset", "linear_noisy", DATASETS),
+    ("model", "Model", "Linear Regression", list(MODELS)),
+    ("scaler", "Feature scaling", "Standard", SCALERS),
+    ("x", "X (rows split by ; columns by ,)", "", None),
+    ("y", "y (comma separated)", "", None),
+    ("lr", "Learning rate", "0.01", None),
+    ("epochs", "Epochs", "2000", None),
+    ("optimizer", "Optimizer", "GD", OPTIMIZERS),
+    ("special", "Degree / k / hidden units", "3", None),
+    ("alpha", "Ridge alpha", "1.0", None),
+    ("min_ms", "Min delay (ms)", "0.05", None),
+    ("max_ms", "Max delay (ms)", "200", None),
+    ("fixed_ms", "Fixed delay (ms)", "30", None),
+]
+
+
+def build(parent):
+    v = {}
+    for key, label, default, choices in FIELDS:
+        ttk.Label(parent, text=label).pack(anchor="w")
+        v[key] = tk.StringVar(value=default)
+        if choices:
+            w = ttk.Combobox(parent, textvariable=v[key], values=choices,
+                             state="readonly", width=32)
+        else:
+            w = ttk.Entry(parent, textvariable=v[key], width=34)
+        w.pack(pady=1)
+        v[key + "_widget"] = w
+    v["adaptive"] = tk.BooleanVar(value=True)
+    ttk.Checkbutton(parent, text="Adaptive speed", variable=v["adaptive"]).pack(anchor="w")
+    return v
