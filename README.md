@@ -66,6 +66,16 @@ AI-Road-from-zero/
 Both live in their own repositories. The copies inside this repo are early working versions.
 
 ---
+## Achievements
+
+Verified certificates from Maktabkhooneh, earned while following this roadmap.
+
+| | |
+|---|---|
+| <a href="https://maktabkhooneh.org/certificates/MK-O13ZU2/?lang=en"><img src="Assets/certificates/certificate-1.png" alt="Certificate 1" width="420"></a> | <a href="https://maktabkhooneh.org/certificates/MK-5PSAGB/?lang=en"><img src="Assets/certificates/certificate-2.png" alt="Certificate 2" width="420"></a> |
+| **[Course title 1]**<br>[Instructor] · [hours] · [month year]<br>[Verify certificate](https://maktabkhooneh.org/certificates/MK-O13ZU2/?lang=en) | **[Course title 2]**<br>[Instructor] · [hours] · [month year]<br>[Verify certificate](https://maktabkhooneh.org/certificates/MK-5PSAGB/?lang=en) |
+
+---
 
 ## What I practice at each stage
 
