@@ -126,21 +126,21 @@ What I learned from, and how I used each one.
 <table>
 <tr>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/python-comprehensive.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/python-comprehensive.webp" width="200"><br>
 <b>Comprehensive Python Programming</b><br>
 Jadi Mirmirani · 17h<br>
 <sub>Beginner to Advanced</sub><br>
 <a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%85%D9%82%D8%AF%D9%85%D8%A7%D8%AA%DB%8C-mk346/"><sub>View course →</sub></a>
 </td>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/machine-learning-python.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/machine-learning-python.webp" width="200"><br>
 <b>Machine Learning with Python</b><br>
 Jadi Mirmirani · 13h<br>
 <sub>Beginner</sub><br>
 <a href="https://maktabkhooneh.org/course/%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-mk1318/"><sub>View course →</sub></a>
 </td>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/deep-learning-tensorflow-keras.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/deep-learning-tensorflow-keras.webp" width="200"><br>
 <b>Deep Learning with TensorFlow &amp; Keras</b><br>
 Alireza Akhavanpour · 41h<br>
 <sub>Beginner</sub><br>
@@ -149,14 +149,14 @@ Alireza Akhavanpour · 41h<br>
 </tr>
 <tr>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/generative-ai-llm.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/generative-ai-llm.webp" width="200"><br>
 <b>Generative AI with LLMs</b><br>
 Alireza Akhavanpour · 22h<br>
 <sub>Beginner to Advanced</sub><br>
 <a href="https://maktabkhooneh.org/course/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D9%88%D9%84%D8%AF-%D9%85%D8%AF%D9%84-%D8%B2%D8%A8%D8%A7%D9%86%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-llm-mk9853/"><sub>View course →</sub></a>
 </td>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/vision-language-models.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/vision-language-models.webp" width="200"><br>
 <b>Vision-Language Models (VLM)</b><br>
 Alireza Akhavanpour · 6h<br>
 <sub>Intermediate</sub><br>
@@ -171,21 +171,21 @@ Alireza Akhavanpour · 6h<br>
 <table>
 <tr>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/git-github.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/git-github.webp" width="200"><br>
 <b>Git &amp; GitHub</b><br>
 Jadi Mirmirani · 8h<br>
 <sub>Beginner to Advanced</sub><br>
 <a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%DA%AF%DB%8C%D8%AA-%D8%AC%D8%A7%D8%AF%DB%8C-mk12029/"><sub>View course →</sub></a>
 </td>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/applied-machine-learning.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/applied-machine-learning.webp" width="200"><br>
 <b>Applied Machine Learning</b><br>
 Soheil Tehranipour · 21h<br>
 <sub>Advanced</sub><br>
 <a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-mk2450/"><sub>View course →</sub></a>
 </td>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/opencv-computer-vision.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/opencv-computer-vision.webp" width="200"><br>
 <b>Image Processing &amp; Computer Vision with OpenCV</b><br>
 Alireza Akhavanpour · 21h<br>
 <sub>Beginner</sub><br>
@@ -194,14 +194,14 @@ Alireza Akhavanpour · 21h<br>
 </tr>
 <tr>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/ai-agent-n8n.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/ai-agent-n8n.webp" width="200"><br>
 <b>Building AI Agents with n8n</b><br>
 Soheil Tehranipour · 14h<br>
 <sub>Beginner to Advanced</sub><br>
 <a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B9%D9%85%D9%84%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA-ai-agent-n8n-mk11887/"><sub>View course →</sub></a>
 </td>
 <td align="center" width="220">
-<img src="Assets/courses/maktabkhooneh/agentic-ai-python.webp" width="200" style="border-radius:12px;"><br>
+<img src="Assets/courses/maktabkhooneh/agentic-ai-python.webp" width="200"><br>
 <b>Agentic AI with Python</b><br>
 Alireza Akhavanpour · 20h<br>
 <sub>Beginner to Advanced</sub><br>
