@@ -109,4 +109,4 @@ Some notebooks load datasets from their local `Assets/` or `Data/` folders. Larg
 
 Pooria Lari
 GitHub: [@Pooria-Lari](https://github.com/Pooria-Lari)
-LinkedIn: _add your link_
+LinkedIn: [Pooria Lari](https://www.linkedin.com/in/pooria-lari/)
