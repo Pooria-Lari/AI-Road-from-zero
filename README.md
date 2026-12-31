@@ -111,15 +111,105 @@ Some notebooks load datasets from their local `Assets/` or `Data/` folders. Larg
 What I learned from, and how I used each one.
 
 ### Books
-| Book                                                               | What I used it for |
-|--------------------------------------------------------------------|---|
-| Python for Programmers by Paul Deitel, Harvey Deitel                                         | [...] |
-| Hands-On Machine Learning, 2nd Edition By Aurélien Géron           | [...] |
-| Deep Learning by Ian Goodfellow, Yoshua Bengio and Aaron Courville | [...] |
-| AI Engineering by Chip Huyen                                       | [...] |
+
+|                               Cover                               | Book | What I used it for |
+|:-----------------------------------------------------------------:|---|---|
+|  <img src="Assets/books/Python-for-Programmers.jpg" width="90">   | **Python for Programmers** — Paul Deitel, Harvey Deitel | Core Python, OOP, and data structures |
+| <img src="Assets/books/Hands-On-Machine-Learning.jpg" width="90"> | **Hands-On Machine Learning (2nd Ed.)** — Aurélien Géron | Classical ML workflows, scikit-learn, and end-to-end projects |
+|       <img src="Assets/books/Deep-Learning.jpg" width="90">       | **Deep Learning** — Ian Goodfellow, Yoshua Bengio, Aaron Courville | Theoretical foundations of neural networks and backpropagation |
+|      <img src="Assets/books/AI-Engineering.jpg" width="90">       | **AI Engineering** — Chip Huyen | LLM applications, RAG, and production AI systems |
 
 ### Maktabkhooneh
 
+#### Main track
+
+<table>
+<tr>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/python-comprehensive.webp" width="200" style="border-radius:12px;"><br>
+<b>Comprehensive Python Programming</b><br>
+Jadi Mirmirani · 17h<br>
+<sub>Beginner to Advanced</sub><br>
+<a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%85%D9%82%D8%AF%D9%85%D8%A7%D8%AA%DB%8C-mk346/"><sub>View course →</sub></a>
+</td>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/machine-learning-python.webp" width="200" style="border-radius:12px;"><br>
+<b>Machine Learning with Python</b><br>
+Jadi Mirmirani · 13h<br>
+<sub>Beginner</sub><br>
+<a href="https://maktabkhooneh.org/course/%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-mk1318/"><sub>View course →</sub></a>
+</td>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/deep-learning-tensorflow-keras.webp" width="200" style="border-radius:12px;"><br>
+<b>Deep Learning with TensorFlow &amp; Keras</b><br>
+Alireza Akhavanpour · 41h<br>
+<sub>Beginner</sub><br>
+<a href="https://maktabkhooneh.org/course/%D8%AF%D9%88%D8%B1%D9%87-%D8%AC%D8%A7%D9%85%D8%B9-%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B9%D9%85%DB%8C%D9%82-tensorflow-keras-mk5653/"><sub>View course →</sub></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/generative-ai-llm.webp" width="200" style="border-radius:12px;"><br>
+<b>Generative AI with LLMs</b><br>
+Alireza Akhavanpour · 22h<br>
+<sub>Beginner to Advanced</sub><br>
+<a href="https://maktabkhooneh.org/course/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D9%88%D9%84%D8%AF-%D9%85%D8%AF%D9%84-%D8%B2%D8%A8%D8%A7%D9%86%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-llm-mk9853/"><sub>View course →</sub></a>
+</td>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/vision-language-models.webp" width="200" style="border-radius:12px;"><br>
+<b>Vision-Language Models (VLM)</b><br>
+Alireza Akhavanpour · 6h<br>
+<sub>Intermediate</sub><br>
+<a href="https://maktabkhooneh.org/course/%D9%85%D8%AF%D9%84-%D8%B2%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8Cvlm-%D8%AF%D8%B1%DA%A9-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D9%81%D8%A7%DB%8C%D9%86%D8%AA%DB%8C%D9%88%D9%86-mk12415/"><sub>View course →</sub></a>
+</td>
+<td></td>
+</tr>
+</table>
+
+#### Parallel / Supplementary track
+
+<table>
+<tr>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/git-github.webp" width="200" style="border-radius:12px;"><br>
+<b>Git &amp; GitHub</b><br>
+Jadi Mirmirani · 8h<br>
+<sub>Beginner to Advanced</sub><br>
+<a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%DA%AF%DB%8C%D8%AA-%D8%AC%D8%A7%D8%AF%DB%8C-mk12029/"><sub>View course →</sub></a>
+</td>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/applied-machine-learning.webp" width="200" style="border-radius:12px;"><br>
+<b>Applied Machine Learning</b><br>
+Soheil Tehranipour · 21h<br>
+<sub>Advanced</sub><br>
+<a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-mk2450/"><sub>View course →</sub></a>
+</td>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/opencv-computer-vision.webp" width="200" style="border-radius:12px;"><br>
+<b>Image Processing &amp; Computer Vision with OpenCV</b><br>
+Alireza Akhavanpour · 21h<br>
+<sub>Beginner</sub><br>
+<a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D8%B4-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D8%A8%DB%8C%D9%86%D8%A7%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-opencv-mk1664/"><sub>View course →</sub></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/ai-agent-n8n.webp" width="200" style="border-radius:12px;"><br>
+<b>Building AI Agents with n8n</b><br>
+Soheil Tehranipour · 14h<br>
+<sub>Beginner to Advanced</sub><br>
+<a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B9%D9%85%D9%84%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA-ai-agent-n8n-mk11887/"><sub>View course →</sub></a>
+</td>
+<td align="center" width="220">
+<img src="Assets/courses/maktabkhooneh/agentic-ai-python.webp" width="200" style="border-radius:12px;"><br>
+<b>Agentic AI with Python</b><br>
+Alireza Akhavanpour · 20h<br>
+<sub>Beginner to Advanced</sub><br>
+<a href="https://maktabkhooneh.org/course/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-agentic-ai-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-mk15783/"><sub>View course →</sub></a>
+</td>
+<td></td>
+</tr>
+</table>
 
 ### AI assistants
 I used Claude and DeepSeek as study partners alongside the books and courses.
@@ -137,5 +227,5 @@ I used Claude and DeepSeek as study partners alongside the books and courses.
 ## Contact
 
 Pooria Lari
-GitHub: [@Pooria-Lari](https://github.com/Pooria-Lari)
+GitHub: [@Pooria-Lari](https://github.com/Pooria-Lari)<br>
 LinkedIn: [Pooria Lari](https://www.linkedin.com/in/pooria-lari/)
