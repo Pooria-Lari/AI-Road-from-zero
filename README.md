@@ -66,6 +66,16 @@ AI-Road-from-zero/
 Both live in their own repositories. The copies inside this repo are early working versions.
 
 ---
+## Achievements
+
+Verified certificates from Maktabkhooneh, earned while following this roadmap.
+
+| | |
+|---|---|
+| <a href="https://maktabkhooneh.org/certificates/MK-O13ZU2/?lang=en"><img src="Assets/certificates/Pooria Lari-MK-5PSAGB.png" alt="Certificate 1" width="420"></a> | <a href="https://maktabkhooneh.org/certificates/MK-5PSAGB/?lang=en"><img src="Assets/certificates/Pooria Lari-MK-O13ZU2.png" alt="Certificate 2" width="420"></a> |
+| **Advanced Python Programming**<br>Mr. Jadi Mirmirani · 6 hours · 12/19/2026<br>[Verify certificate](https://maktabkhooneh.org/certificates/MK-5PSAGB/?lang=en) | **Machine Learning with Python**<br>Mr. Jadi Mirmirani · 13 hours · 12/22/2026<br>[Verify certificate](https://maktabkhooneh.org/certificates/MK-O13ZU2/?lang=en) |
+
+---
 
 ## What I practice at each stage
 
@@ -94,6 +104,25 @@ jupyter notebook
 ```
 
 Some notebooks load datasets from their local `Assets/` or `Data/` folders. Large datasets (for example UNSW-NB15) are not stored in the repository; each project README says where to download them.
+
+---
+## Resources
+
+What I learned from, and how I used each one.
+
+### Books
+| Book                                                               | What I used it for |
+|--------------------------------------------------------------------|---|
+| Python for Programmers by Paul Deitel, Harvey Deitel                                         | [...] |
+| Hands-On Machine Learning, 2nd Edition By Aurélien Géron           | [...] |
+| Deep Learning by Ian Goodfellow, Yoshua Bengio and Aaron Courville | [...] |
+| AI Engineering by Chip Huyen                                       | [...] |
+
+### Maktabkhooneh
+
+
+### AI assistants
+I used Claude and DeepSeek as study partners alongside the books and courses.
 
 ---
 
