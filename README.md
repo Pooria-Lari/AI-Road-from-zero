@@ -229,6 +229,7 @@ I use AI models to support my learning, each with a clearly separated role.
 **Where I draw the line**
 
 The helper chat is only for things that are not part of what I'm studying and that I don't need to learn right now. For example, while training a deep learning model, I might want a custom callback-based progress bar instead of the default `verbose` output.
+
 ---
 
 ## Notes and credits
