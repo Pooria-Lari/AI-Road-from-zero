@@ -221,6 +221,15 @@ I use AI models to support my learning, each with a clearly separated role.
 | DeepSeek (chat 2) | Helper | Handles side tasks outside the lesson, which keeps the coaching chat focused and fast |
 | Claude | Advisor and planner | Analyzes my progress, chooses the topics and decides how much time each one gets |
 
+### Rules the coach follows
+
+The coach chat runs on a written prompt that tells it to act as a strict engineering lead:
+
+- **No solution code.** It provides only starter code (such as loading data and the train/test split), and I write the core code myself.
+- **No flattery.** Wrong or half-complete answers are rejected, with the reason.
+- **Three exercises per session** (basic, intermediate, challenging), given one at a time. All three must pass before the next session starts.
+- **Short lesson first.** Each exercise comes after the concept, its logic and common pitfalls.
+
 **Why this setup**
 
 - **DeepSeek for daily practice:** its free tier handles the long, frequent text exchanges I need, such as sending code for review and getting lessons back.
@@ -229,6 +238,13 @@ I use AI models to support my learning, each with a clearly separated role.
 **Where I draw the line**
 
 The helper chat is only for things that are not part of what I'm studying and that I don't need to learn right now. For example, while training a deep learning model, I might want a custom callback-based progress bar instead of the default `verbose` output.
+
+**The mentor prompt**
+
+The coach chat runs on a written prompt: it acts as a strict engineering lead, gives no solution code, and requires three exercises to pass before the next session. You can read it here:
+
+- [English](Docs/mentor-prompt.md) (translated from Persian)
+- [فارسی](Docs/mentor-prompt-persian.md) (original)
 
 ---
 
