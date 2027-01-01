@@ -8,6 +8,37 @@ Every folder is a stage of the roadmap: course notebooks, practice, from-scratch
 
 ---
 
+<table>
+<tr>
+<td>
+
+**Table of contents**
+
+---
+
+- [Progress](#progress)
+- [Repository structure](#repository-structure)
+- [Featured projects](#featured-projects)
+- [Achievements](#achievements)
+- [What I practice at each stage](#what-i-practice-at-each-stage)
+- [Tech stack](#tech-stack)
+- [How to run](#how-to-run)
+- [Resources](#resources)
+  - [Books](#books)
+  - [Maktabkhooneh](#maktabkhooneh)
+    - [Main track](#main-track)
+    - [Parallel / Supplementary track](#parallel--supplementary-track)
+- [AI assistants](#ai-assistants)
+  - [Rules the coach follows](#rules-the-coach-follows)
+- [Notes and credits](#notes-and-credits)
+- [Contact](#contact)
+
+</td>
+</tr>
+</table>
+
+---
+
 ## Progress
 
 | Stage | Folder | Status |
