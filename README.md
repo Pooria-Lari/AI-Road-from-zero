@@ -211,9 +211,24 @@ Alireza Akhavanpour · 20h<br>
 </tr>
 </table>
 
-### AI assistants
-I used Claude and DeepSeek as study partners alongside the books and courses.
+## AI assistants
 
+I use AI models to support my learning, each with a clearly separated role.
+
+| Assistant | Role | What it does |
+|---|---|---|
+| DeepSeek (chat 1) | Coach (main chat) | Teaches the lessons, gives me exercises, reviews my code and corrects my mistakes |
+| DeepSeek (chat 2) | Helper | Handles side tasks outside the lesson, which keeps the coaching chat focused and fast |
+| Claude | Advisor and planner | Analyzes my progress, chooses the topics and decides how much time each one gets |
+
+**Why this setup**
+
+- **DeepSeek for daily practice:** its free tier handles the long, frequent text exchanges I need, such as sending code for review and getting lessons back.
+- **Claude for planning:** I find that its models, such as Sonnet, analyze my situation in more depth and with more care.
+
+**Where I draw the line**
+
+The helper chat is only for things that are not part of what I'm studying and that I don't need to learn right now. For example, while training a deep learning model, I might want a custom callback-based progress bar instead of the default `verbose` output.
 ---
 
 ## Notes and credits
